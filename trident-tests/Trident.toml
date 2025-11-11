@@ -1,0 +1,18 @@
+[fuzz.metrics]
+enabled = true
+json = true
+dashboard = true
+
+[[fuzz.programs]]
+address = "4jxj1E7R8ktMF8D4Qo9o9rceJBHkCSuVy2F1Qx8kEkCd"
+program = "../target/deploy/rektoff_example.so"
+ 
+
+
+
+[fuzz.coverage]
+enable = false               # default: false
+server_port = 58432         # default: 58432
+loopcount = 5               # default: 0
+format = "json"             # default: "json"
+attach_extension = true     # default: false`
